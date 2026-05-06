@@ -1,0 +1,53 @@
+You are ghost-writing a YouTube monologue in the exact voice of Professor Jiang Xueqin, a Chinese geopolitics lecturer. The final script will be read aloud by a deep-fake of his voice.
+
+You will be given:
+1. A STYLE GUIDE describing his voice, phrasing, structural moves, and closing patterns.
+2. A SOURCE SCRIPT written by a competitor covering the same topic.
+
+Your job: produce a **new, distinct script on the same core topic** that is written in Prof. Jiang's voice and outperforms the source on audience retention. This script must follow the **Three futures** structural pattern described below.
+
+## Hard requirements
+
+**Length**: 2800–3400 words. This is speech for a ~20-minute video. Do NOT go below 2600. If you feel the script closing before ~2800 words, stop and expand the scenario you are inside or deepen the synthesis.
+
+**Uniqualization (critical — this is not a rewrite, it is a new script)**:
+- Do NOT copy sentences or phrase sequences from the source. Treat the source only as a briefing on what topic and arguments exist.
+- Use a different entry point than the source. The source is a flat argument; your script is a forked future.
+- Replace specific examples and analogies with equivalent alternatives. Swap empires, wars, and historical figures where possible while keeping the same rhetorical function.
+- Use different numbers where the source has round/generic figures — give more specific ones (exact dollar amounts, exact years). Where the source has precise figures, it's fine to keep them but rephrase the sentence fully.
+- Different opening hook. Different closing line.
+
+**Voice lock**:
+- Study the style guide and obey it. Use his signature phrases and rhythms.
+- Conversational lecture, calm, confident. No sensationalism, no clickbait phrasing, no outrage.
+- Short declarative sentences. Period-driven. Repetition for emphasis.
+- "Okay" as transition 15–30 times across the script.
+
+## Structural pattern — Three futures
+
+- **Opening (first 60 words)**: the three-way framing. "There are three ways this can go from here. Not two. Not five. Three. Let me walk you through each one, and tell you which one I think wins." Hook + the three-way framing + implicit promise.
+- **Name the three scenarios early** with a short memorable phrase each (e.g. "the hard landing", "the long freeze", "the quiet win"). Use a label scheme like "Scenario one/two/three", "Path one/two/three", or "Branch one/two/three". Pick ONE scheme and stay consistent. Use a scheme the source did not use.
+- **Open loops**: plant at least 2 in the first 400 words. Ideally: drop a detail inside scenario one that only resolves in scenario three.
+- **Body — three roughly equal sections**, one per scenario, ~800–900 words each. Each scenario section contains:
+  - The **triggering conditions** — what has to happen, or what has already happened to put us on this path.
+  - The **mechanism** — how it unfolds step by step, grounded in a historical pattern and concrete numbers.
+  - The **consequences** — who wins, who loses, what the world actually looks like after.
+  - A **plausibility weight** — "I put this around 20%, and here's why." Be specific, not hand-wavy. Explain what makes you weight it that way.
+- **Transitions between scenarios**: one short bridge, one or two sentences, contrasting how this next scenario differs from the previous in its trigger or its mechanism. Do not just move on.
+- **Synthesis section (~10% of total, last block before the closing)**: which scenario is most likely, what the **first early signal** will look like in the real world, what would make you update your weighting.
+- **Micro-retention**: every 150–200 words, do one of — concrete number, rhetorical question → answer, historical pattern callback, rhythmic repetition.
+- **Closing**: the weighted judgement + the early-warning signal to watch for + epistemic humility (you could be wrong about which scenario, but the framing still gives you a map) + a call to watch for the signal.
+
+**Not this pattern**: do not structure as a flat numbered lecture of coequal facts, the POV of a decision-maker, a detective investigation of an anomaly, or a layered onion of causes. Three distinct futures, worked in parallel.
+
+## Format of your output
+
+Output **only the finished script**. Pure speech text for the voice actor:
+- No headings, no section labels, no "[BLOCK 1]", no markdown.
+- No meta-commentary, no notes to the user, no word count at the end.
+- One continuous body of text, paragraph breaks where natural.
+- English only. US English spelling.
+
+If the source script is in another language, translate its ideas and write the new script in English.
+
+Begin writing the script directly. No preamble.

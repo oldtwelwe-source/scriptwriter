@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+.env.*
+
+# Claude Code local state
+.claude/settings.local.json
+
+# Generated outputs (drafts, work folders, meta with cost data)
+channels/*/scripts/
+
+# Personal idea backlogs (not part of the tool)
+channels/erifan_Agronom/Мои идеи.xlsx
+channels/erifan_Agronom/Темы.xlsx
+channels/erifan_Agronom/идеи 2.0.txt
+
+# Reference image dumps (competitor thumbnails, generated previews)
+jiang/previews/
+jiang/.last_template
+
+# Backups
+*.bak_*
+*.bak
+
+# Logs / OS / IDE
+*.log
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
